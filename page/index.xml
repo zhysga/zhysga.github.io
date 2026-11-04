@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
     <channel>
-        <title>Pages on 张鸿洋的项目站</title>
+        <title>Pages on hongzhangyang的项目站</title>
         <link>https://zhysga.github.io/page/</link>
-        <description>Recent content in Pages on 张鸿洋的项目站</description>
+        <description>Recent content in Pages on hongzhangyang的项目站</description>
         <generator>Hugo -- gohugo.io</generator>
         <language>zh-cn</language>
         <lastBuildDate>Wed, 04 Nov 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://zhysga.github.io/page/index.xml" rel="self" type="application/rss+xml" /><item>
@@ -10,7 +10,7 @@
             <link>https://zhysga.github.io/%E5%85%B3%E4%BA%8E/</link>
             <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
             <guid>https://zhysga.github.io/%E5%85%B3%E4%BA%8E/</guid>
-            <description>&lt;h1 id=&#34;张鸿洋-hongyang-zhang&#34;&gt;张鸿洋 (Hongyang Zhang)&#xA;&lt;/h1&gt;&lt;p&gt;独立研究者 / AI 工程师。邮箱：275538731@qq.com&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;经历&lt;/strong&gt;：AI 架构师与算法工程师背景，覆盖大模型微调、RAG / 多智能体系统、金融量化预测、NLP 内容安全等方向；3 项发明专利第一作者。&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;本站&lt;/strong&gt;：用 Hugo + Stack 主题搭建，中英双语，源仓库 &lt;a class=&#34;link&#34; href=&#34;https://github.com/zhysga/blog-source&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;zhysga/blog-source&lt;/a&gt;，由 GitHub Actions 自动构建发布。&lt;/p&gt;&#xA;</description>
+            <description>&lt;h1 id=&#34;hongzhangyang&#34;&gt;hongzhangyang&#xA;&lt;/h1&gt;&lt;p&gt;独立研究者 / AI 工程师。邮箱：275538731@qq.com&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;经历&lt;/strong&gt;：AI 架构师与算法工程师背景，覆盖大模型微调、RAG / 多智能体系统、金融量化预测、NLP 内容安全等方向；3 项发明专利第一作者。&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;本站&lt;/strong&gt;：用 Hugo + Stack 主题搭建，中英双语，源仓库 &lt;a class=&#34;link&#34; href=&#34;https://github.com/zhysga/blog-source&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;zhysga/blog-source&lt;/a&gt;，由 GitHub Actions 自动构建发布。&lt;/p&gt;&#xA;</description>
         </item><item>
             <title>归档</title>
             <link>https://zhysga.github.io/%E5%BD%92%E6%A1%A3/</link>

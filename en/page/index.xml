@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
     <channel>
-        <title>Pages on Hongyang Zhang&#39;s Projects</title>
+        <title>Pages on hongzhangyang&#39;s Projects</title>
         <link>https://zhysga.github.io/en/page/</link>
-        <description>Recent content in Pages on Hongyang Zhang&#39;s Projects</description>
+        <description>Recent content in Pages on hongzhangyang&#39;s Projects</description>
         <generator>Hugo -- gohugo.io</generator>
         <language>en</language>
         <lastBuildDate>Wed, 04 Nov 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://zhysga.github.io/en/page/index.xml" rel="self" type="application/rss+xml" /><item>
@@ -10,7 +10,7 @@
             <link>https://zhysga.github.io/en/about/</link>
             <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
             <guid>https://zhysga.github.io/en/about/</guid>
-            <description>&lt;h1 id=&#34;hongyang-zhang-张鸿洋&#34;&gt;Hongyang Zhang (张鸿洋)&#xA;&lt;/h1&gt;&lt;p&gt;Independent researcher / AI engineer. Email: &lt;a class=&#34;link&#34; href=&#34;mailto:275538731@qq.com&#34; &gt;275538731@qq.com&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Background&lt;/strong&gt;: AI architect and algorithm engineer covering LLM fine-tuning, RAG / multi-agent systems, quantitative finance forecasting and NLP content safety. First author on 3 invention patents.&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;This site&lt;/strong&gt;: built with Hugo + the Stack theme, bilingual (zh/en), source repo &lt;a class=&#34;link&#34; href=&#34;https://github.com/zhysga/blog-source&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;zhysga/blog-source&lt;/a&gt;, auto-built and published by GitHub Actions.&lt;/p&gt;&#xA;</description>
+            <description>&lt;h1 id=&#34;hongzhangyang&#34;&gt;hongzhangyang&#xA;&lt;/h1&gt;&lt;p&gt;Independent researcher / AI engineer. Email: &lt;a class=&#34;link&#34; href=&#34;mailto:275538731@qq.com&#34; &gt;275538731@qq.com&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Background&lt;/strong&gt;: AI architect and algorithm engineer covering LLM fine-tuning, RAG / multi-agent systems, quantitative finance forecasting and NLP content safety. First author on 3 invention patents.&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;This site&lt;/strong&gt;: built with Hugo + the Stack theme, bilingual (zh/en), source repo &lt;a class=&#34;link&#34; href=&#34;https://github.com/zhysga/blog-source&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;zhysga/blog-source&lt;/a&gt;, auto-built and published by GitHub Actions.&lt;/p&gt;&#xA;</description>
         </item><item>
             <title>Archives</title>
             <link>https://zhysga.github.io/en/archives/</link>
