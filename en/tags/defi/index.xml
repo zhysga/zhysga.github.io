@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+    <channel>
+        <title>DeFi on Hongyang Zhang&#39;s Projects</title>
+        <link>https://zhysga.github.io/en/tags/defi/</link>
+        <description>Recent content in DeFi on Hongyang Zhang&#39;s Projects</description>
+        <generator>Hugo -- gohugo.io</generator>
+        <language>en</language>
+        <lastBuildDate>Sun, 01 Jun 2025 00:00:00 +0000</lastBuildDate><atom:link href="https://zhysga.github.io/en/tags/defi/index.xml" rel="self" type="application/rss+xml" /><item>
+            <title>AI-DEFI-SOL-PRO: High-Performance On-Chain Strategy Engine</title>
+            <link>https://zhysga.github.io/en/p/ai-defi-sol-pro-high-performance-on-chain-strategy-engine/</link>
+            <pubDate>Sun, 01 Jun 2025 00:00:00 +0000</pubDate>
+            <guid>https://zhysga.github.io/en/p/ai-defi-sol-pro-high-performance-on-chain-strategy-engine/</guid>
+            <description>&lt;p&gt;A DeFi strategy engine for the Solana ecosystem: a high-performance execution framework plus real-time on-chain data streaming, covering arbitrage signals, position management and a risk-control loop. Contains both Python and Rust components.&lt;/p&gt;&#xA;&lt;p&gt;Highlights:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Real-time on-chain data feed&lt;/li&gt;&#xA;&lt;li&gt;Rust performance core&lt;/li&gt;&#xA;&lt;li&gt;Pluggable strategy engine&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;hr&gt;&#xA;&lt;p&gt;📦 &lt;strong&gt;GitHub repo&lt;/strong&gt;: &lt;a class=&#34;link&#34; href=&#34;https://github.com/zhysga/ai_defi_sol_pro&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;zhysga/ai_defi_sol_pro&lt;/a&gt;&lt;/p&gt;&#xA;</description>
+        </item></channel>
+</rss>

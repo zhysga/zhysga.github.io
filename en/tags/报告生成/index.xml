@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+    <channel>
+        <title>报告生成 on Hongyang Zhang&#39;s Projects</title>
+        <link>https://zhysga.github.io/en/tags/%E6%8A%A5%E5%91%8A%E7%94%9F%E6%88%90/</link>
+        <description>Recent content in 报告生成 on Hongyang Zhang&#39;s Projects</description>
+        <generator>Hugo -- gohugo.io</generator>
+        <language>en</language>
+        <lastBuildDate>Thu, 01 Aug 2024 00:00:00 +0000</lastBuildDate><atom:link href="https://zhysga.github.io/en/tags/%E6%8A%A5%E5%91%8A%E7%94%9F%E6%88%90/index.xml" rel="self" type="application/rss+xml" /><item>
+            <title>LLM Auto Report Generation System</title>
+            <link>https://zhysga.github.io/en/p/llm-auto-report-generation-system/</link>
+            <pubDate>Thu, 01 Aug 2024 00:00:00 +0000</pubDate>
+            <guid>https://zhysga.github.io/en/p/llm-auto-report-generation-system/</guid>
+            <description>&lt;p&gt;A fully automated pipeline that uses LLMs to collect data, analyse it and generate structured reports, with templated sections, chart references and a human review interface.&lt;/p&gt;&#xA;&lt;p&gt;Scenarios: investment daily briefs / ops weekly reports / technical inspection reports&lt;/p&gt;&#xA;&lt;hr&gt;&#xA;&lt;p&gt;📦 &lt;strong&gt;GitHub repo&lt;/strong&gt;: &lt;a class=&#34;link&#34; href=&#34;https://github.com/zhysga/llmAutoReport&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;zhysga/llmAutoReport&lt;/a&gt;&lt;/p&gt;&#xA;</description>
+        </item></channel>
+</rss>

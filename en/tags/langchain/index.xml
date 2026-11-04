@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+    <channel>
+        <title>LangChain on Hongyang Zhang&#39;s Projects</title>
+        <link>https://zhysga.github.io/en/tags/langchain/</link>
+        <description>Recent content in LangChain on Hongyang Zhang&#39;s Projects</description>
+        <generator>Hugo -- gohugo.io</generator>
+        <language>en</language>
+        <lastBuildDate>Mon, 01 Dec 2025 00:00:00 +0000</lastBuildDate><atom:link href="https://zhysga.github.io/en/tags/langchain/index.xml" rel="self" type="application/rss+xml" /><item>
+            <title>AgenticRAG: Multi-Agent Hybrid Retrieval RAG System</title>
+            <link>https://zhysga.github.io/en/p/agenticrag-multi-agent-hybrid-retrieval-rag-system/</link>
+            <pubDate>Mon, 01 Dec 2025 00:00:00 +0000</pubDate>
+            <guid>https://zhysga.github.io/en/p/agenticrag-multi-agent-hybrid-retrieval-rag-system/</guid>
+            <description>&lt;p&gt;This project implements an Agentic RAG architecture: a planning agent decides the retrieval strategy; a hybrid layer combines BM25 sparse recall with dense vector recall; a cross-encoder re-ranker produces the final context.&lt;/p&gt;&#xA;&lt;p&gt;Key features:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Hybrid retrieval: BM25 + dense vectors&lt;/li&gt;&#xA;&lt;li&gt;Re-ranking with a cross-encoder&lt;/li&gt;&#xA;&lt;li&gt;Multi-agent roles: planner / retriever / generator&lt;/li&gt;&#xA;&lt;li&gt;End-to-end Python implementation&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;hr&gt;&#xA;&lt;p&gt;📦 &lt;strong&gt;GitHub repo&lt;/strong&gt;: &lt;a class=&#34;link&#34; href=&#34;https://github.com/zhysga/AgenticRAG&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;zhysga/AgenticRAG&lt;/a&gt;&lt;/p&gt;&#xA;</description>
+        </item></channel>
+</rss>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+    <channel>
+        <title>工具调用 on 张鸿洋的项目站</title>
+        <link>https://zhysga.github.io/tags/%E5%B7%A5%E5%85%B7%E8%B0%83%E7%94%A8/</link>
+        <description>Recent content in 工具调用 on 张鸿洋的项目站</description>
+        <generator>Hugo -- gohugo.io</generator>
+        <language>zh-cn</language>
+        <lastBuildDate>Fri, 01 Mar 2024 00:00:00 +0000</lastBuildDate><atom:link href="https://zhysga.github.io/tags/%E5%B7%A5%E5%85%B7%E8%B0%83%E7%94%A8/index.xml" rel="self" type="application/rss+xml" /><item>
+            <title>AI Agent：LLM 智能体基础框架</title>
+            <link>https://zhysga.github.io/p/ai-agentllm-%E6%99%BA%E8%83%BD%E4%BD%93%E5%9F%BA%E7%A1%80%E6%A1%86%E6%9E%B6/</link>
+            <pubDate>Fri, 01 Mar 2024 00:00:00 +0000</pubDate>
+            <guid>https://zhysga.github.io/p/ai-agentllm-%E6%99%BA%E8%83%BD%E4%BD%93%E5%9F%BA%E7%A1%80%E6%A1%86%E6%9E%B6/</guid>
+            <description>&lt;p&gt;LLM 智能体的教学级基础框架：实现 ReAct 循环、工具注册与调用、记忆管理，作为后续多个多智能体项目的底座。&lt;/p&gt;&#xA;&lt;h1 id=&#34;组件react--tool-registry--memory&#34;&gt;组件：ReAct / Tool Registry / Memory&#xA;&lt;/h1&gt;&lt;hr&gt;&#xA;&lt;p&gt;📦 &lt;strong&gt;GitHub 仓库&lt;/strong&gt;：&lt;a class=&#34;link&#34; href=&#34;https://github.com/zhysga/AI_agent&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;zhysga/AI_agent&lt;/a&gt;&lt;/p&gt;&#xA;</description>
+        </item></channel>
+</rss>

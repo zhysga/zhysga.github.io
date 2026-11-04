@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+    <channel>
+        <title>Hongyang Zhang&#39;s Projects</title>
+        <link>https://zhysga.github.io/en/</link>
+        <description>Recent content on Hongyang Zhang&#39;s Projects</description>
+        <generator>Hugo -- gohugo.io</generator>
+        <language>en</language>
+        <lastBuildDate>Mon, 01 Dec 2025 00:00:00 +0000</lastBuildDate><atom:link href="https://zhysga.github.io/en/index.xml" rel="self" type="application/rss+xml" /><item>
+            <title>AgenticRAG: Multi-Agent Hybrid Retrieval RAG System</title>
+            <link>https://zhysga.github.io/en/p/agenticrag-multi-agent-hybrid-retrieval-rag-system/</link>
+            <pubDate>Mon, 01 Dec 2025 00:00:00 +0000</pubDate>
+            <guid>https://zhysga.github.io/en/p/agenticrag-multi-agent-hybrid-retrieval-rag-system/</guid>
+            <description>&lt;p&gt;This project implements an Agentic RAG architecture: a planning agent decides the retrieval strategy; a hybrid layer combines BM25 sparse recall with dense vector recall; a cross-encoder re-ranker produces the final context.&lt;/p&gt;&#xA;&lt;p&gt;Key features:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Hybrid retrieval: BM25 + dense vectors&lt;/li&gt;&#xA;&lt;li&gt;Re-ranking with a cross-encoder&lt;/li&gt;&#xA;&lt;li&gt;Multi-agent roles: planner / retriever / generator&lt;/li&gt;&#xA;&lt;li&gt;End-to-end Python implementation&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;hr&gt;&#xA;&lt;p&gt;📦 &lt;strong&gt;GitHub repo&lt;/strong&gt;: &lt;a class=&#34;link&#34; href=&#34;https://github.com/zhysga/AgenticRAG&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;zhysga/AgenticRAG&lt;/a&gt;&lt;/p&gt;&#xA;</description>
+        </item><item>
+            <title>Multi-Agent Collaboration System with LangGraph</title>
+            <link>https://zhysga.github.io/en/p/multi-agent-collaboration-system-with-langgraph/</link>
+            <pubDate>Fri, 01 Aug 2025 00:00:00 +0000</pubDate>
+            <guid>https://zhysga.github.io/en/p/multi-agent-collaboration-system-with-langgraph/</guid>
+            <description>&lt;p&gt;Orchestrates multiple specialised agents (retrieval, analysis, synthesis, QA) over a LangGraph state machine, with explicit nodes/edges, conditional routing, retry loops and shared global state.&lt;/p&gt;&#xA;&lt;p&gt;Stack: LangGraph / LangChain / Python&lt;/p&gt;&#xA;&lt;hr&gt;&#xA;&lt;p&gt;📦 &lt;strong&gt;GitHub repo&lt;/strong&gt;: &lt;a class=&#34;link&#34; href=&#34;https://github.com/zhysga/multi_agent_coope_with_graphDrag&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;zhysga/multi_agent_coope_with_graphDrag&lt;/a&gt;&lt;/p&gt;&#xA;</description>
+        </item><item>
+            <title>AI-DEFI-SOL-PRO: High-Performance On-Chain Strategy Engine</title>
+            <link>https://zhysga.github.io/en/p/ai-defi-sol-pro-high-performance-on-chain-strategy-engine/</link>
+            <pubDate>Sun, 01 Jun 2025 00:00:00 +0000</pubDate>
+            <guid>https://zhysga.github.io/en/p/ai-defi-sol-pro-high-performance-on-chain-strategy-engine/</guid>
+            <description>&lt;p&gt;A DeFi strategy engine for the Solana ecosystem: a high-performance execution framework plus real-time on-chain data streaming, covering arbitrage signals, position management and a risk-control loop. Contains both Python and Rust components.&lt;/p&gt;&#xA;&lt;p&gt;Highlights:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Real-time on-chain data feed&lt;/li&gt;&#xA;&lt;li&gt;Rust performance core&lt;/li&gt;&#xA;&lt;li&gt;Pluggable strategy engine&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;hr&gt;&#xA;&lt;p&gt;📦 &lt;strong&gt;GitHub repo&lt;/strong&gt;: &lt;a class=&#34;link&#34; href=&#34;https://github.com/zhysga/ai_defi_sol_pro&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;zhysga/ai_defi_sol_pro&lt;/a&gt;&lt;/p&gt;&#xA;</description>
+        </item><item>
+            <title>US Stock Predictor: Transformer &#43; Focal Loss &#43; 152 Technical Features</title>
+            <link>https://zhysga.github.io/en/p/us-stock-predictor-transformer--focal-loss--152-technical-features/</link>
+            <pubDate>Sat, 01 Mar 2025 00:00:00 +0000</pubDate>
+            <guid>https://zhysga.github.io/en/p/us-stock-predictor-transformer--focal-loss--152-technical-features/</guid>
+            <description>&lt;p&gt;A directional stock-prediction model built on a Transformer encoder. The input fuses 152 hand-crafted technical indicators; training uses Focal Loss to handle the class imbalance of surge/crash samples.&lt;/p&gt;&#xA;&lt;p&gt;Stack: PyTorch / feature engineering / backtesting&lt;/p&gt;&#xA;&lt;hr&gt;&#xA;&lt;p&gt;📦 &lt;strong&gt;GitHub repo&lt;/strong&gt;: &lt;a class=&#34;link&#34; href=&#34;https://github.com/zhysga/us_stock_predictor&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;zhysga/us_stock_predictor&lt;/a&gt;&lt;/p&gt;&#xA;</description>
+        </item><item>
+            <title>Deep-Learning US Stock Prediction &amp; Backtesting System</title>
+            <link>https://zhysga.github.io/en/p/deep-learning-us-stock-prediction-backtesting-system/</link>
+            <pubDate>Fri, 01 Nov 2024 00:00:00 +0000</pubDate>
+            <guid>https://zhysga.github.io/en/p/deep-learning-us-stock-prediction-backtesting-system/</guid>
+            <description>&lt;p&gt;A pure deep-learning approach without a classic ML pipeline: an end-to-end time-series model maps raw market data straight to trading signals, validated by a built-in rolling backtesting framework.&lt;/p&gt;&#xA;&lt;p&gt;Modules: data pipeline / model / rolling backtest&lt;/p&gt;&#xA;&lt;hr&gt;&#xA;&lt;p&gt;📦 &lt;strong&gt;GitHub repo&lt;/strong&gt;: &lt;a class=&#34;link&#34; href=&#34;https://github.com/zhysga/uspre_back_noml&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;zhysga/uspre_back_noml&lt;/a&gt;&lt;/p&gt;&#xA;</description>
+        </item><item>
+            <title>LLM Auto Report Generation System</title>
+            <link>https://zhysga.github.io/en/p/llm-auto-report-generation-system/</link>
+            <pubDate>Thu, 01 Aug 2024 00:00:00 +0000</pubDate>
+            <guid>https://zhysga.github.io/en/p/llm-auto-report-generation-system/</guid>
+            <description>&lt;p&gt;A fully automated pipeline that uses LLMs to collect data, analyse it and generate structured reports, with templated sections, chart references and a human review interface.&lt;/p&gt;&#xA;&lt;p&gt;Scenarios: investment daily briefs / ops weekly reports / technical inspection reports&lt;/p&gt;&#xA;&lt;hr&gt;&#xA;&lt;p&gt;📦 &lt;strong&gt;GitHub repo&lt;/strong&gt;: &lt;a class=&#34;link&#34; href=&#34;https://github.com/zhysga/llmAutoReport&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;zhysga/llmAutoReport&lt;/a&gt;&lt;/p&gt;&#xA;</description>
+        </item><item>
+            <title>Agent-Based Automatic Report Generation with LLMs</title>
+            <link>https://zhysga.github.io/en/p/agent-based-automatic-report-generation-with-llms/</link>
+            <pubDate>Wed, 01 May 2024 00:00:00 +0000</pubDate>
+            <guid>https://zhysga.github.io/en/p/agent-based-automatic-report-generation-with-llms/</guid>
+            <description>&lt;p&gt;The Chinese sister project of llmAutoReport: an LLM agent is the core execution unit, automatically completing the full report chain — data fetching, attribution analysis, drafting and typesetting.&lt;/p&gt;&#xA;&lt;p&gt;Differences: agent-style orchestration + Chinese document formatting standards&lt;/p&gt;&#xA;&lt;hr&gt;&#xA;&lt;p&gt;📦 &lt;strong&gt;GitHub repo&lt;/strong&gt;: &lt;a class=&#34;link&#34; href=&#34;https://github.com/zhysga/llm_agent_report&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;zhysga/llm_agent_report&lt;/a&gt;&lt;/p&gt;&#xA;</description>
+        </item><item>
+            <title>AI Agent: A Foundation Framework for LLM Agents</title>
+            <link>https://zhysga.github.io/en/p/ai-agent-a-foundation-framework-for-llm-agents/</link>
+            <pubDate>Fri, 01 Mar 2024 00:00:00 +0000</pubDate>
+            <guid>https://zhysga.github.io/en/p/ai-agent-a-foundation-framework-for-llm-agents/</guid>
+            <description>&lt;p&gt;A teaching-grade foundation framework for LLM agents: implements the ReAct loop, tool registration &amp;amp; invocation, and memory management — the base layer for several later multi-agent projects.&lt;/p&gt;&#xA;&lt;p&gt;Components: ReAct / Tool Registry / Memory&lt;/p&gt;&#xA;&lt;hr&gt;&#xA;&lt;p&gt;📦 &lt;strong&gt;GitHub repo&lt;/strong&gt;: &lt;a class=&#34;link&#34; href=&#34;https://github.com/zhysga/AI_agent&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;zhysga/AI_agent&lt;/a&gt;&lt;/p&gt;&#xA;</description>
+        </item><item>
+            <title>Remote Sensing Image Semantic Segmentation</title>
+            <link>https://zhysga.github.io/en/p/remote-sensing-image-semantic-segmentation/</link>
+            <pubDate>Thu, 01 Jun 2023 00:00:00 +0000</pubDate>
+            <guid>https://zhysga.github.io/en/p/remote-sensing-image-semantic-segmentation/</guid>
+            <description>&lt;p&gt;Semantic segmentation of remote-sensing imagery: deep convolutional networks perform pixel-level land-cover classification on multispectral images, targeting land-use surveys.&lt;/p&gt;&#xA;&lt;p&gt;Stack: PyTorch / U-Net variants / GDAL&lt;/p&gt;&#xA;&lt;hr&gt;&#xA;&lt;p&gt;📦 &lt;strong&gt;GitHub repo&lt;/strong&gt;: &lt;a class=&#34;link&#34; href=&#34;https://github.com/zhysga/Remote_sensing_image_segmentation&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;zhysga/Remote_sensing_image_segmentation&lt;/a&gt;&lt;/p&gt;&#xA;</description>
+        </item><item>
+            <title>NFT Smart Contract Learning Project</title>
+            <link>https://zhysga.github.io/en/p/nft-smart-contract-learning-project/</link>
+            <pubDate>Thu, 01 Sep 2022 00:00:00 +0000</pubDate>
+            <guid>https://zhysga.github.io/en/p/nft-smart-contract-learning-project/</guid>
+            <description>&lt;p&gt;A structured Solidity project for learning ERC-721/ERC-1155: covers minting, royalties, on-chain metadata and the full contract-testing chain.&lt;/p&gt;&#xA;&lt;p&gt;Stack: Solidity / Hardhat / OpenSea protocol&lt;/p&gt;&#xA;&lt;hr&gt;&#xA;&lt;p&gt;📦 &lt;strong&gt;GitHub repo&lt;/strong&gt;: &lt;a class=&#34;link&#34; href=&#34;https://github.com/zhysga/NFT_learn&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;zhysga/NFT_learn&lt;/a&gt;&lt;/p&gt;&#xA;</description>
+        </item><item>
+            <title>AgentCourt Multi-Agent Court (DeepSeek Edition)</title>
+            <link>https://zhysga.github.io/en/p/agentcourt-multi-agent-court-deepseek-edition/</link>
+            <pubDate>Sat, 01 Feb 2025 00:00:00 +0000</pubDate>
+            <guid>https://zhysga.github.io/en/p/agentcourt-multi-agent-court-deepseek-edition/</guid>
+            <description>&lt;p&gt;A fork of the open-source AgentCourt project: the underlying LLM is replaced with DeepSeek R1, and a Streamlit visualisation frontend is added, simulating a courtroom of prosecution / defence / judge agents.&lt;/p&gt;&#xA;&lt;p&gt;Changes: DeepSeek R1 integration / Streamlit frontend&lt;/p&gt;&#xA;&lt;hr&gt;&#xA;&lt;p&gt;📦 &lt;strong&gt;GitHub repo&lt;/strong&gt;: &lt;a class=&#34;link&#34; href=&#34;https://github.com/zhysga/AgentCourt_deepseek&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;zhysga/AgentCourt_deepseek&lt;/a&gt;&lt;/p&gt;&#xA;</description>
+        </item></channel>
+</rss>

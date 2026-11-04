@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+    <channel>
+        <title>CV on 张鸿洋的项目站</title>
+        <link>https://zhysga.github.io/tags/cv/</link>
+        <description>Recent content in CV on 张鸿洋的项目站</description>
+        <generator>Hugo -- gohugo.io</generator>
+        <language>zh-cn</language>
+        <lastBuildDate>Thu, 01 Jun 2023 00:00:00 +0000</lastBuildDate><atom:link href="https://zhysga.github.io/tags/cv/index.xml" rel="self" type="application/rss+xml" /><item>
+            <title>遥感图像语义分割</title>
+            <link>https://zhysga.github.io/p/%E9%81%A5%E6%84%9F%E5%9B%BE%E5%83%8F%E8%AF%AD%E4%B9%89%E5%88%86%E5%89%B2/</link>
+            <pubDate>Thu, 01 Jun 2023 00:00:00 +0000</pubDate>
+            <guid>https://zhysga.github.io/p/%E9%81%A5%E6%84%9F%E5%9B%BE%E5%83%8F%E8%AF%AD%E4%B9%89%E5%88%86%E5%89%B2/</guid>
+            <description>&lt;p&gt;面向遥感影像的地物语义分割项目，基于深度卷积网络对多光谱影像进行像素级分类，服务于土地利用调查场景。&lt;/p&gt;&#xA;&lt;h1 id=&#34;技术栈pytorch--u-net-变体--gdal&#34;&gt;技术栈：PyTorch / U-Net 变体 / GDAL&#xA;&lt;/h1&gt;&lt;hr&gt;&#xA;&lt;p&gt;📦 &lt;strong&gt;GitHub 仓库&lt;/strong&gt;：&lt;a class=&#34;link&#34; href=&#34;https://github.com/zhysga/Remote_sensing_image_segmentation&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;zhysga/Remote_sensing_image_segmentation&lt;/a&gt;&lt;/p&gt;&#xA;</description>
+        </item></channel>
+</rss>

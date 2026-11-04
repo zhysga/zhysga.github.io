@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+    <channel>
+        <title>量化 on 张鸿洋的项目站</title>
+        <link>https://zhysga.github.io/tags/%E9%87%8F%E5%8C%96/</link>
+        <description>Recent content in 量化 on 张鸿洋的项目站</description>
+        <generator>Hugo -- gohugo.io</generator>
+        <language>zh-cn</language>
+        <lastBuildDate>Sun, 01 Jun 2025 00:00:00 +0000</lastBuildDate><atom:link href="https://zhysga.github.io/tags/%E9%87%8F%E5%8C%96/index.xml" rel="self" type="application/rss+xml" /><item>
+            <title>AI-DEFI-SOL-PRO：高性能链上策略引擎</title>
+            <link>https://zhysga.github.io/p/ai-defi-sol-pro%E9%AB%98%E6%80%A7%E8%83%BD%E9%93%BE%E4%B8%8A%E7%AD%96%E7%95%A5%E5%BC%95%E6%93%8E/</link>
+            <pubDate>Sun, 01 Jun 2025 00:00:00 +0000</pubDate>
+            <guid>https://zhysga.github.io/p/ai-defi-sol-pro%E9%AB%98%E6%80%A7%E8%83%BD%E9%93%BE%E4%B8%8A%E7%AD%96%E7%95%A5%E5%BC%95%E6%93%8E/</guid>
+            <description>&lt;p&gt;面向 Solana 生态的 DeFi 策略引擎：高性能策略执行框架 + 实时链上数据流处理，覆盖链上套利信号、仓位管理与风控闭环。项目同时包含 Python 与 Rust 组件。&lt;/p&gt;&#xA;&lt;h1 id=&#34;亮点&#34;&gt;亮点：&#xA;&lt;/h1&gt;&lt;ul&gt;&#xA;&lt;li&gt;实时链上数据流&lt;/li&gt;&#xA;&lt;li&gt;Rust 高性能核心&lt;/li&gt;&#xA;&lt;li&gt;策略引擎可插拔&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;hr&gt;&#xA;&lt;p&gt;📦 &lt;strong&gt;GitHub 仓库&lt;/strong&gt;：&lt;a class=&#34;link&#34; href=&#34;https://github.com/zhysga/ai_defi_sol_pro&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;zhysga/ai_defi_sol_pro&lt;/a&gt;&lt;/p&gt;&#xA;</description>
+        </item><item>
+            <title>美股预测系统：Transformer &#43; Focal Loss &#43; 152 技术指标</title>
+            <link>https://zhysga.github.io/p/%E7%BE%8E%E8%82%A1%E9%A2%84%E6%B5%8B%E7%B3%BB%E7%BB%9Ftransformer--focal-loss--152-%E6%8A%80%E6%9C%AF%E6%8C%87%E6%A0%87/</link>
+            <pubDate>Sat, 01 Mar 2025 00:00:00 +0000</pubDate>
+            <guid>https://zhysga.github.io/p/%E7%BE%8E%E8%82%A1%E9%A2%84%E6%B5%8B%E7%B3%BB%E7%BB%9Ftransformer--focal-loss--152-%E6%8A%80%E6%9C%AF%E6%8C%87%E6%A0%87/</guid>
+            <description>&lt;p&gt;以 Transformer 编码器为骨干的股价方向预测模型，输入侧融合 152 个手工技术指标特征，训练侧使用 Focal Loss 缓解暴涨暴跌样本的类别不平衡问题。&lt;/p&gt;&#xA;&lt;h1 id=&#34;技术栈pytorch--特征工程--回测框架&#34;&gt;技术栈：PyTorch / 特征工程 / 回测框架&#xA;&lt;/h1&gt;&lt;hr&gt;&#xA;&lt;p&gt;📦 &lt;strong&gt;GitHub 仓库&lt;/strong&gt;：&lt;a class=&#34;link&#34; href=&#34;https://github.com/zhysga/us_stock_predictor&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;zhysga/us_stock_predictor&lt;/a&gt;&lt;/p&gt;&#xA;</description>
+        </item><item>
+            <title>深度学习美股预测回测系统</title>
+            <link>https://zhysga.github.io/p/%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0%E7%BE%8E%E8%82%A1%E9%A2%84%E6%B5%8B%E5%9B%9E%E6%B5%8B%E7%B3%BB%E7%BB%9F/</link>
+            <pubDate>Fri, 01 Nov 2024 00:00:00 +0000</pubDate>
+            <guid>https://zhysga.github.io/p/%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0%E7%BE%8E%E8%82%A1%E9%A2%84%E6%B5%8B%E5%9B%9E%E6%B5%8B%E7%B3%BB%E7%BB%9F/</guid>
+            <description>&lt;p&gt;不依赖传统机器学习管道的纯深度学习方案：端到端时序模型直接由原始行情输出交易信号，并内置滚动回测评估框架验证策略有效性。&lt;/p&gt;&#xA;&lt;h1 id=&#34;模块数据管道--模型--滚动回测&#34;&gt;模块：数据管道 / 模型 / 滚动回测&#xA;&lt;/h1&gt;&lt;hr&gt;&#xA;&lt;p&gt;📦 &lt;strong&gt;GitHub 仓库&lt;/strong&gt;：&lt;a class=&#34;link&#34; href=&#34;https://github.com/zhysga/uspre_back_noml&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;zhysga/uspre_back_noml&lt;/a&gt;&lt;/p&gt;&#xA;</description>
+        </item></channel>
+</rss>

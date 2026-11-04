@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+    <channel>
+        <title>Transformer on 张鸿洋的项目站</title>
+        <link>https://zhysga.github.io/tags/transformer/</link>
+        <description>Recent content in Transformer on 张鸿洋的项目站</description>
+        <generator>Hugo -- gohugo.io</generator>
+        <language>zh-cn</language>
+        <lastBuildDate>Sat, 01 Mar 2025 00:00:00 +0000</lastBuildDate><atom:link href="https://zhysga.github.io/tags/transformer/index.xml" rel="self" type="application/rss+xml" /><item>
+            <title>美股预测系统：Transformer &#43; Focal Loss &#43; 152 技术指标</title>
+            <link>https://zhysga.github.io/p/%E7%BE%8E%E8%82%A1%E9%A2%84%E6%B5%8B%E7%B3%BB%E7%BB%9Ftransformer--focal-loss--152-%E6%8A%80%E6%9C%AF%E6%8C%87%E6%A0%87/</link>
+            <pubDate>Sat, 01 Mar 2025 00:00:00 +0000</pubDate>
+            <guid>https://zhysga.github.io/p/%E7%BE%8E%E8%82%A1%E9%A2%84%E6%B5%8B%E7%B3%BB%E7%BB%9Ftransformer--focal-loss--152-%E6%8A%80%E6%9C%AF%E6%8C%87%E6%A0%87/</guid>
+            <description>&lt;p&gt;以 Transformer 编码器为骨干的股价方向预测模型，输入侧融合 152 个手工技术指标特征，训练侧使用 Focal Loss 缓解暴涨暴跌样本的类别不平衡问题。&lt;/p&gt;&#xA;&lt;h1 id=&#34;技术栈pytorch--特征工程--回测框架&#34;&gt;技术栈：PyTorch / 特征工程 / 回测框架&#xA;&lt;/h1&gt;&lt;hr&gt;&#xA;&lt;p&gt;📦 &lt;strong&gt;GitHub 仓库&lt;/strong&gt;：&lt;a class=&#34;link&#34; href=&#34;https://github.com/zhysga/us_stock_predictor&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;zhysga/us_stock_predictor&lt;/a&gt;&lt;/p&gt;&#xA;</description>
+        </item></channel>
+</rss>

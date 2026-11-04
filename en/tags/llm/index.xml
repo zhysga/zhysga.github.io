@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+    <channel>
+        <title>LLM on Hongyang Zhang&#39;s Projects</title>
+        <link>https://zhysga.github.io/en/tags/llm/</link>
+        <description>Recent content in LLM on Hongyang Zhang&#39;s Projects</description>
+        <generator>Hugo -- gohugo.io</generator>
+        <language>en</language>
+        <lastBuildDate>Thu, 01 Aug 2024 00:00:00 +0000</lastBuildDate><atom:link href="https://zhysga.github.io/en/tags/llm/index.xml" rel="self" type="application/rss+xml" /><item>
+            <title>LLM Auto Report Generation System</title>
+            <link>https://zhysga.github.io/en/p/llm-auto-report-generation-system/</link>
+            <pubDate>Thu, 01 Aug 2024 00:00:00 +0000</pubDate>
+            <guid>https://zhysga.github.io/en/p/llm-auto-report-generation-system/</guid>
+            <description>&lt;p&gt;A fully automated pipeline that uses LLMs to collect data, analyse it and generate structured reports, with templated sections, chart references and a human review interface.&lt;/p&gt;&#xA;&lt;p&gt;Scenarios: investment daily briefs / ops weekly reports / technical inspection reports&lt;/p&gt;&#xA;&lt;hr&gt;&#xA;&lt;p&gt;📦 &lt;strong&gt;GitHub repo&lt;/strong&gt;: &lt;a class=&#34;link&#34; href=&#34;https://github.com/zhysga/llmAutoReport&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;zhysga/llmAutoReport&lt;/a&gt;&lt;/p&gt;&#xA;</description>
+        </item><item>
+            <title>Agent-Based Automatic Report Generation with LLMs</title>
+            <link>https://zhysga.github.io/en/p/agent-based-automatic-report-generation-with-llms/</link>
+            <pubDate>Wed, 01 May 2024 00:00:00 +0000</pubDate>
+            <guid>https://zhysga.github.io/en/p/agent-based-automatic-report-generation-with-llms/</guid>
+            <description>&lt;p&gt;The Chinese sister project of llmAutoReport: an LLM agent is the core execution unit, automatically completing the full report chain — data fetching, attribution analysis, drafting and typesetting.&lt;/p&gt;&#xA;&lt;p&gt;Differences: agent-style orchestration + Chinese document formatting standards&lt;/p&gt;&#xA;&lt;hr&gt;&#xA;&lt;p&gt;📦 &lt;strong&gt;GitHub repo&lt;/strong&gt;: &lt;a class=&#34;link&#34; href=&#34;https://github.com/zhysga/llm_agent_report&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;zhysga/llm_agent_report&lt;/a&gt;&lt;/p&gt;&#xA;</description>
+        </item><item>
+            <title>AI Agent: A Foundation Framework for LLM Agents</title>
+            <link>https://zhysga.github.io/en/p/ai-agent-a-foundation-framework-for-llm-agents/</link>
+            <pubDate>Fri, 01 Mar 2024 00:00:00 +0000</pubDate>
+            <guid>https://zhysga.github.io/en/p/ai-agent-a-foundation-framework-for-llm-agents/</guid>
+            <description>&lt;p&gt;A teaching-grade foundation framework for LLM agents: implements the ReAct loop, tool registration &amp;amp; invocation, and memory management — the base layer for several later multi-agent projects.&lt;/p&gt;&#xA;&lt;p&gt;Components: ReAct / Tool Registry / Memory&lt;/p&gt;&#xA;&lt;hr&gt;&#xA;&lt;p&gt;📦 &lt;strong&gt;GitHub repo&lt;/strong&gt;: &lt;a class=&#34;link&#34; href=&#34;https://github.com/zhysga/AI_agent&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;zhysga/AI_agent&lt;/a&gt;&lt;/p&gt;&#xA;</description>
+        </item></channel>
+</rss>

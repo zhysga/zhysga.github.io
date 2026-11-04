@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+    <channel>
+        <title>回测 on 张鸿洋的项目站</title>
+        <link>https://zhysga.github.io/tags/%E5%9B%9E%E6%B5%8B/</link>
+        <description>Recent content in 回测 on 张鸿洋的项目站</description>
+        <generator>Hugo -- gohugo.io</generator>
+        <language>zh-cn</language>
+        <lastBuildDate>Fri, 01 Nov 2024 00:00:00 +0000</lastBuildDate><atom:link href="https://zhysga.github.io/tags/%E5%9B%9E%E6%B5%8B/index.xml" rel="self" type="application/rss+xml" /><item>
+            <title>深度学习美股预测回测系统</title>
+            <link>https://zhysga.github.io/p/%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0%E7%BE%8E%E8%82%A1%E9%A2%84%E6%B5%8B%E5%9B%9E%E6%B5%8B%E7%B3%BB%E7%BB%9F/</link>
+            <pubDate>Fri, 01 Nov 2024 00:00:00 +0000</pubDate>
+            <guid>https://zhysga.github.io/p/%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0%E7%BE%8E%E8%82%A1%E9%A2%84%E6%B5%8B%E5%9B%9E%E6%B5%8B%E7%B3%BB%E7%BB%9F/</guid>
+            <description>&lt;p&gt;不依赖传统机器学习管道的纯深度学习方案：端到端时序模型直接由原始行情输出交易信号，并内置滚动回测评估框架验证策略有效性。&lt;/p&gt;&#xA;&lt;h1 id=&#34;模块数据管道--模型--滚动回测&#34;&gt;模块：数据管道 / 模型 / 滚动回测&#xA;&lt;/h1&gt;&lt;hr&gt;&#xA;&lt;p&gt;📦 &lt;strong&gt;GitHub 仓库&lt;/strong&gt;：&lt;a class=&#34;link&#34; href=&#34;https://github.com/zhysga/uspre_back_noml&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;zhysga/uspre_back_noml&lt;/a&gt;&lt;/p&gt;&#xA;</description>
+        </item></channel>
+</rss>

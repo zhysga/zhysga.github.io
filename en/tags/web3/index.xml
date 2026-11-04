@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+    <channel>
+        <title>Web3 on Hongyang Zhang&#39;s Projects</title>
+        <link>https://zhysga.github.io/en/tags/web3/</link>
+        <description>Recent content in Web3 on Hongyang Zhang&#39;s Projects</description>
+        <generator>Hugo -- gohugo.io</generator>
+        <language>en</language>
+        <lastBuildDate>Thu, 01 Sep 2022 00:00:00 +0000</lastBuildDate><atom:link href="https://zhysga.github.io/en/tags/web3/index.xml" rel="self" type="application/rss+xml" /><item>
+            <title>NFT Smart Contract Learning Project</title>
+            <link>https://zhysga.github.io/en/p/nft-smart-contract-learning-project/</link>
+            <pubDate>Thu, 01 Sep 2022 00:00:00 +0000</pubDate>
+            <guid>https://zhysga.github.io/en/p/nft-smart-contract-learning-project/</guid>
+            <description>&lt;p&gt;A structured Solidity project for learning ERC-721/ERC-1155: covers minting, royalties, on-chain metadata and the full contract-testing chain.&lt;/p&gt;&#xA;&lt;p&gt;Stack: Solidity / Hardhat / OpenSea protocol&lt;/p&gt;&#xA;&lt;hr&gt;&#xA;&lt;p&gt;📦 &lt;strong&gt;GitHub repo&lt;/strong&gt;: &lt;a class=&#34;link&#34; href=&#34;https://github.com/zhysga/NFT_learn&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;zhysga/NFT_learn&lt;/a&gt;&lt;/p&gt;&#xA;</description>
+        </item></channel>
+</rss>

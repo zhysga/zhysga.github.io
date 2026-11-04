@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+    <channel>
+        <title>多智能体 on 张鸿洋的项目站</title>
+        <link>https://zhysga.github.io/tags/%E5%A4%9A%E6%99%BA%E8%83%BD%E4%BD%93/</link>
+        <description>Recent content in 多智能体 on 张鸿洋的项目站</description>
+        <generator>Hugo -- gohugo.io</generator>
+        <language>zh-cn</language>
+        <lastBuildDate>Mon, 01 Dec 2025 00:00:00 +0000</lastBuildDate><atom:link href="https://zhysga.github.io/tags/%E5%A4%9A%E6%99%BA%E8%83%BD%E4%BD%93/index.xml" rel="self" type="application/rss+xml" /><item>
+            <title>AgenticRAG：多智能体混合检索 RAG 系统</title>
+            <link>https://zhysga.github.io/p/agenticrag%E5%A4%9A%E6%99%BA%E8%83%BD%E4%BD%93%E6%B7%B7%E5%90%88%E6%A3%80%E7%B4%A2-rag-%E7%B3%BB%E7%BB%9F/</link>
+            <pubDate>Mon, 01 Dec 2025 00:00:00 +0000</pubDate>
+            <guid>https://zhysga.github.io/p/agenticrag%E5%A4%9A%E6%99%BA%E8%83%BD%E4%BD%93%E6%B7%B7%E5%90%88%E6%A3%80%E7%B4%A2-rag-%E7%B3%BB%E7%BB%9F/</guid>
+            <description>&lt;p&gt;本项目实现了一套 Agentic RAG 架构：由规划智能体决定检索策略，混合检索层组合 BM25 稀疏召回与向量稠密召回，再经交叉编码器重排序（re-ranking）输出最终上下文。&lt;/p&gt;&#xA;&lt;h1 id=&#34;主要特点&#34;&gt;主要特点：&#xA;&lt;/h1&gt;&lt;ul&gt;&#xA;&lt;li&gt;混合检索：BM25 + 向量召回双通道&lt;/li&gt;&#xA;&lt;li&gt;重排序：cross-encoder 精排&lt;/li&gt;&#xA;&lt;li&gt;多智能体协作：规划 / 检索 / 生成角色分离&lt;/li&gt;&#xA;&lt;li&gt;全链路 Python 实现&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;hr&gt;&#xA;&lt;p&gt;📦 &lt;strong&gt;GitHub 仓库&lt;/strong&gt;：&lt;a class=&#34;link&#34; href=&#34;https://github.com/zhysga/AgenticRAG&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;zhysga/AgenticRAG&lt;/a&gt;&lt;/p&gt;&#xA;</description>
+        </item><item>
+            <title>基于 LangGraph 的多智能体协作系统</title>
+            <link>https://zhysga.github.io/p/%E5%9F%BA%E4%BA%8E-langgraph-%E7%9A%84%E5%A4%9A%E6%99%BA%E8%83%BD%E4%BD%93%E5%8D%8F%E4%BD%9C%E7%B3%BB%E7%BB%9F/</link>
+            <pubDate>Fri, 01 Aug 2025 00:00:00 +0000</pubDate>
+            <guid>https://zhysga.github.io/p/%E5%9F%BA%E4%BA%8E-langgraph-%E7%9A%84%E5%A4%9A%E6%99%BA%E8%83%BD%E4%BD%93%E5%8D%8F%E4%BD%9C%E7%B3%BB%E7%BB%9F/</guid>
+            <description>&lt;p&gt;使用 LangGraph 状态图编排多个专职智能体（检索、分析、汇总、质控），通过显式的节点与边定义协作拓扑，支持条件路由、循环重试与全局状态共享。&lt;/p&gt;&#xA;&lt;h1 id=&#34;技术栈langgraph--langchain--python&#34;&gt;技术栈：LangGraph / LangChain / Python&#xA;&lt;/h1&gt;&lt;hr&gt;&#xA;&lt;p&gt;📦 &lt;strong&gt;GitHub 仓库&lt;/strong&gt;：&lt;a class=&#34;link&#34; href=&#34;https://github.com/zhysga/multi_agent_coope_with_graphDrag&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;zhysga/multi_agent_coope_with_graphDrag&lt;/a&gt;&lt;/p&gt;&#xA;</description>
+        </item><item>
+            <title>AgentCourt 多智能体法庭（DeepSeek 版）</title>
+            <link>https://zhysga.github.io/p/agentcourt-%E5%A4%9A%E6%99%BA%E8%83%BD%E4%BD%93%E6%B3%95%E5%BA%ADdeepseek-%E7%89%88/</link>
+            <pubDate>Sat, 01 Feb 2025 00:00:00 +0000</pubDate>
+            <guid>https://zhysga.github.io/p/agentcourt-%E5%A4%9A%E6%99%BA%E8%83%BD%E4%BD%93%E6%B3%95%E5%BA%ADdeepseek-%E7%89%88/</guid>
+            <description>&lt;p&gt;基于 AgentCourt 开源项目改造：将底层大模型替换为 DeepSeek R1，并新增基于 Streamlit 的可视化交互页面，模拟控辩审三方智能体的法庭对抗。&lt;/p&gt;&#xA;&lt;h1 id=&#34;改动deepseek-r1-接入--streamlit-可视化前端&#34;&gt;改动：DeepSeek R1 接入 / Streamlit 可视化前端&#xA;&lt;/h1&gt;&lt;hr&gt;&#xA;&lt;p&gt;📦 &lt;strong&gt;GitHub 仓库&lt;/strong&gt;：&lt;a class=&#34;link&#34; href=&#34;https://github.com/zhysga/AgentCourt_deepseek&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;zhysga/AgentCourt_deepseek&lt;/a&gt;&lt;/p&gt;&#xA;</description>
+        </item></channel>
+</rss>

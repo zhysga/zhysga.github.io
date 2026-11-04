@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+    <channel>
+        <title>Solidity on 张鸿洋的项目站</title>
+        <link>https://zhysga.github.io/tags/solidity/</link>
+        <description>Recent content in Solidity on 张鸿洋的项目站</description>
+        <generator>Hugo -- gohugo.io</generator>
+        <language>zh-cn</language>
+        <lastBuildDate>Thu, 01 Sep 2022 00:00:00 +0000</lastBuildDate><atom:link href="https://zhysga.github.io/tags/solidity/index.xml" rel="self" type="application/rss+xml" /><item>
+            <title>NFT 智能合约学习工程</title>
+            <link>https://zhysga.github.io/p/nft-%E6%99%BA%E8%83%BD%E5%90%88%E7%BA%A6%E5%AD%A6%E4%B9%A0%E5%B7%A5%E7%A8%8B/</link>
+            <pubDate>Thu, 01 Sep 2022 00:00:00 +0000</pubDate>
+            <guid>https://zhysga.github.io/p/nft-%E6%99%BA%E8%83%BD%E5%90%88%E7%BA%A6%E5%AD%A6%E4%B9%A0%E5%B7%A5%E7%A8%8B/</guid>
+            <description>&lt;p&gt;系统学习 ERC-721/ERC-1155 标准的 Solidity 工程：涵盖铸造、版税、元数据上链与合约测试完整链路。&lt;/p&gt;&#xA;&lt;h1 id=&#34;技术栈solidity--hardhat--opensea-协议&#34;&gt;技术栈：Solidity / Hardhat / OpenSea 协议&#xA;&lt;/h1&gt;&lt;hr&gt;&#xA;&lt;p&gt;📦 &lt;strong&gt;GitHub 仓库&lt;/strong&gt;：&lt;a class=&#34;link&#34; href=&#34;https://github.com/zhysga/NFT_learn&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;zhysga/NFT_learn&lt;/a&gt;&lt;/p&gt;&#xA;</description>
+        </item></channel>
+</rss>

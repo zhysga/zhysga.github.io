@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+    <channel>
+        <title>DeepSeek on 张鸿洋的项目站</title>
+        <link>https://zhysga.github.io/tags/deepseek/</link>
+        <description>Recent content in DeepSeek on 张鸿洋的项目站</description>
+        <generator>Hugo -- gohugo.io</generator>
+        <language>zh-cn</language>
+        <lastBuildDate>Sat, 01 Feb 2025 00:00:00 +0000</lastBuildDate><atom:link href="https://zhysga.github.io/tags/deepseek/index.xml" rel="self" type="application/rss+xml" /><item>
+            <title>AgentCourt 多智能体法庭（DeepSeek 版）</title>
+            <link>https://zhysga.github.io/p/agentcourt-%E5%A4%9A%E6%99%BA%E8%83%BD%E4%BD%93%E6%B3%95%E5%BA%ADdeepseek-%E7%89%88/</link>
+            <pubDate>Sat, 01 Feb 2025 00:00:00 +0000</pubDate>
+            <guid>https://zhysga.github.io/p/agentcourt-%E5%A4%9A%E6%99%BA%E8%83%BD%E4%BD%93%E6%B3%95%E5%BA%ADdeepseek-%E7%89%88/</guid>
+            <description>&lt;p&gt;基于 AgentCourt 开源项目改造：将底层大模型替换为 DeepSeek R1，并新增基于 Streamlit 的可视化交互页面，模拟控辩审三方智能体的法庭对抗。&lt;/p&gt;&#xA;&lt;h1 id=&#34;改动deepseek-r1-接入--streamlit-可视化前端&#34;&gt;改动：DeepSeek R1 接入 / Streamlit 可视化前端&#xA;&lt;/h1&gt;&lt;hr&gt;&#xA;&lt;p&gt;📦 &lt;strong&gt;GitHub 仓库&lt;/strong&gt;：&lt;a class=&#34;link&#34; href=&#34;https://github.com/zhysga/AgentCourt_deepseek&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;zhysga/AgentCourt_deepseek&lt;/a&gt;&lt;/p&gt;&#xA;</description>
+        </item></channel>
+</rss>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+    <channel>
+        <title>Transformer on Hongyang Zhang&#39;s Projects</title>
+        <link>https://zhysga.github.io/en/tags/transformer/</link>
+        <description>Recent content in Transformer on Hongyang Zhang&#39;s Projects</description>
+        <generator>Hugo -- gohugo.io</generator>
+        <language>en</language>
+        <lastBuildDate>Sat, 01 Mar 2025 00:00:00 +0000</lastBuildDate><atom:link href="https://zhysga.github.io/en/tags/transformer/index.xml" rel="self" type="application/rss+xml" /><item>
+            <title>US Stock Predictor: Transformer &#43; Focal Loss &#43; 152 Technical Features</title>
+            <link>https://zhysga.github.io/en/p/us-stock-predictor-transformer--focal-loss--152-technical-features/</link>
+            <pubDate>Sat, 01 Mar 2025 00:00:00 +0000</pubDate>
+            <guid>https://zhysga.github.io/en/p/us-stock-predictor-transformer--focal-loss--152-technical-features/</guid>
+            <description>&lt;p&gt;A directional stock-prediction model built on a Transformer encoder. The input fuses 152 hand-crafted technical indicators; training uses Focal Loss to handle the class imbalance of surge/crash samples.&lt;/p&gt;&#xA;&lt;p&gt;Stack: PyTorch / feature engineering / backtesting&lt;/p&gt;&#xA;&lt;hr&gt;&#xA;&lt;p&gt;📦 &lt;strong&gt;GitHub repo&lt;/strong&gt;: &lt;a class=&#34;link&#34; href=&#34;https://github.com/zhysga/us_stock_predictor&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;zhysga/us_stock_predictor&lt;/a&gt;&lt;/p&gt;&#xA;</description>
+        </item></channel>
+</rss>
