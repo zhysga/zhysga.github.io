@@ -4,7 +4,7 @@ date: 2026-11-04
 menu: main
 ---
 
-# 张鸿洋 (Hongyang Zhang)
+# hongzhangyang
 
 独立研究者 / AI 工程师。邮箱：275538731@qq.com
 

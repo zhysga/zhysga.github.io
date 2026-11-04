@@ -4,7 +4,7 @@ date: 2026-11-04
 menu: main
 ---
 
-# Hongyang Zhang (张鸿洋)
+# hongzhangyang
 
 Independent researcher / AI engineer. Email: 275538731@qq.com
 
