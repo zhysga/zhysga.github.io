@@ -1,7 +1,7 @@
 baseurl: https://zhysga.github.io/
 languageCode: zh-cn
 theme: hugo-theme-stack
-title: hongzhangyang的项目站
+title: zhysga的项目站
 
 # ---------- 双语 i18n 核心配置（沿用参考站机制） ----------
 DefaultContentLanguage: zh-cn
@@ -11,14 +11,14 @@ hasCJKLanguage: true
 languages:
   zh-cn:
     languageName: 中文
-    title: hongzhangyang的项目站
+    title: zhysga的项目站
     weight: 1
     params:
       sidebar:
         subtitle: AI Agent · RAG · 量化金融 · 多智能体
   en:
     languageName: English
-    title: hongzhangyang's Projects
+    title: zhysga's Projects
     weight: 2
     params:
       sidebar:
